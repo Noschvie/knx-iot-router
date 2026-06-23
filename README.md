@@ -75,7 +75,7 @@ KNX IoT Point API devices are discovered via CoAP Multicast (`/.well-known/core`
 |---|---|
 | [semantic-knx-gateway](https://github.com/Noschvie/semantic-knx-gateway) | KNX TP bus access, State Management, REST API |
 | [node-coap](https://github.com/mcollina/node-coap) | CoAP Server/Client |
-| [cbor](https://github.com/hildjj/node-cbor) | CBOR encoding/decoding |
+| [cbor2](https://github.com/hildjj/cbor2) | CBOR encoding/decoding |
 
 ### Prerequisites
 
